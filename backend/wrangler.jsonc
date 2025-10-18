@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-10-12",
+  // "compatibility_flags": [
+  //   "nodejs_compat"
+  // ],
+ "vars": {
+    "DATABASE_URL": "prisma+postgres://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza19EeHA4anhHYlJNMmRTbXZCVkJxWm8iLCJhcGlfa2V5IjoiMDFLN0JRTlgyMENGRlAwMTk4VE5CQTdaR1IiLCJ0ZW5hbnRfaWQiOiJhYjkwNGY2MTQ2ZTYzYTcyZWIyMjZiYzA2Y2NmOTY5ZTJjYjE1Nzk4MjY5MDgwNGEzMDM1MDE5YjA5YWJiNjMxIiwiaW50ZXJuYWxfc2VjcmV0IjoiMTk4NTYwZTItMTZmYS00YTFmLTlkY2YtMTU4OTc0Zjg1ODM5In0.ebKkJ31-2fo0LuFq-GZANZzenjekpX_HLfWam8l3A04"
+  },
+  // "kv_namespaces": [
+  //   {
+  //     "binding": "MY_KV_NAMESPACE",
+  //     "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  //   }
+  // ],
+  // "r2_buckets": [
+  //   {
+  //     "binding": "MY_BUCKET",
+  //     "bucket_name": "my-bucket"
+  //   }
+  // ],
+  // "d1_databases": [
+  //   {
+  //     "binding": "MY_DB",
+  //     "database_name": "my-database",
+  //     "database_id": ""
+  //   }
+  // ],
+  // "ai": {
+  //   "binding": "AI"
+  // },
+  // "observability": {
+  //   "enabled": true,
+  //   "head_sampling_rate": 1
+  // }
+}
